@@ -65,6 +65,7 @@ layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 4
 theme_override_font_sizes/font_size = 50
+disabled = true
 text = "Roguelike"
 
 [node name="Campaign" type="Button" parent="Control/PanelContainer/MarginContainer/VBoxContainer/Menu" unique_id=13430079]
@@ -84,6 +85,7 @@ layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 10
 theme_override_font_sizes/font_size = 50
+disabled = true
 text = "      PvP      "
 
 [node name="MarginContainer" type="MarginContainer" parent="Control/PanelContainer/MarginContainer/VBoxContainer/Menu/VBoxContainer" unique_id=30435506]
@@ -97,6 +99,7 @@ layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 8
 theme_override_font_sizes/font_size = 50
+disabled = true
 text = "    Cards    "
 
 [connection signal="button_down" from="Control/PanelContainer/MarginContainer/VBoxContainer/Menu/Roguelike" to="Control" method="RoguelikePressed"]

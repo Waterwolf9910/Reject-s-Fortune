@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="SER375 Game"
+config/name="Reject's Fortune"
 run/main_scene="uid://b8umvly5stvjn"
 config/features=PackedStringArray("4.6", "C#", "Mobile")
 config/icon="res://icon.svg"
@@ -33,7 +33,7 @@ window/per_pixel_transparency/allowed=true
 
 [dotnet]
 
-project/assembly_name="SER375 Game"
+project/assembly_name="Rejects Fortune"
 
 [file_customization]
 
