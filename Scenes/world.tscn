@@ -21,19 +21,31 @@
 [ext_resource type="PackedScene" uid="uid://yqk5seouwmfr" path="res://Scenes/subscenes/house_2_inside.tscn" id="19_1cojt"]
 [ext_resource type="PackedScene" uid="uid://cd00d6g6xa6ud" path="res://Scenes/subscenes/house_1_inside.tscn" id="20_yq1aw"]
 
-[sub_resource type="Texture2D" id="Texture2D_1cojt"]
-resource_local_to_scene = false
-resource_name = ""
-
 [sub_resource type="Resource" id="Resource_e8g6r"]
 script = ExtResource("5_e0ngr")
+image = ExtResource("11_ikia7")
 message = "*ruff ruff!*(Welcome back Iris!)"
 character_name = "Churro"
 metadata/_custom_type_script = "uid://c5ik32mvnpeit"
 
 [sub_resource type="Resource" id="Resource_t2t4p"]
 script = ExtResource("7_hgpy0")
-messages = Array[ExtResource("5_e0ngr")]([SubResource("Resource_e8g6r")])
+messages = [SubResource("Resource_e8g6r")]
+
+[sub_resource type="Texture2D" id="Texture2D_1cojt"]
+resource_local_to_scene = false
+resource_name = ""
+
+[sub_resource type="Resource" id="Resource_yq1aw"]
+script = ExtResource("5_e0ngr")
+message = "Hey, I'm Lexi."
+character_name = "Lexi"
+metadata/_custom_type_script = "uid://c5ik32mvnpeit"
+
+[sub_resource type="Resource" id="Resource_pyn1s"]
+script = ExtResource("7_hgpy0")
+messages = Array[ExtResource("5_e0ngr")]([SubResource("Resource_yq1aw")])
+metadata/_custom_type_script = "uid://34gndysbd477"
 
 [node name="World2" type="Node2D" unique_id=271241442]
 
@@ -101,6 +113,9 @@ components = Dictionary[String, Variant]({
 [node name="Lexi" parent="." unique_id=1154217795 instance=ExtResource("2_8j60k")]
 position = Vector2(190, 78)
 texture = ExtResource("9_7yui6")
+components = Dictionary[String, Variant]({
+"dialogue": SubResource("Resource_pyn1s")
+})
 
 [node name="Malcom" parent="." unique_id=1681694001 instance=ExtResource("2_8j60k")]
 position = Vector2(698, 331)
