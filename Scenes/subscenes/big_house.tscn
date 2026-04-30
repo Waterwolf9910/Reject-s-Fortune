@@ -3,8 +3,10 @@
 [ext_resource type="Texture2D" uid="uid://dnpmiw8n2bpf8" path="res://Assets/Sprites/PokemonLike.png" id="1_j2h3p"]
 [ext_resource type="PackedScene" uid="uid://ceffltnbwgmos" path="res://Nodes/Map Objects/unpassable.tscn" id="2_yyu3d"]
 [ext_resource type="PackedScene" uid="uid://dhp6c0dkif6sm" path="res://Nodes/Entities/npc.tscn" id="4_71itv"]
+[ext_resource type="Script" uid="uid://c5ik32mvnpeit" path="res://Scripts/Resources/ConversationMessage.cs" id="5_aq5xe"]
 [ext_resource type="Texture2D" uid="uid://oi33fypl8lmt" path="res://Assets/Sprites/Malcom_Sprite.png" id="5_xb5hj"]
 [ext_resource type="Texture2D" uid="uid://du5kslfhyavwt" path="res://Assets/Sprites/Churro_Godot.png" id="6_trnbh"]
+[ext_resource type="Script" uid="uid://34gndysbd477" path="res://Scripts/Resources/Conversation.cs" id="6_wn7uf"]
 [ext_resource type="PackedScene" uid="uid://dxjeci6g50e7o" path="res://Nodes/Map Objects/travel_point.tscn" id="7_k6cfo"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yyu3d"]
@@ -882,6 +884,37 @@ texture = ExtResource("1_j2h3p")
 [sub_resource type="TileSet" id="TileSet_btwc2"]
 sources/0 = SubResource("TileSetAtlasSource_yyu3d")
 
+[sub_resource type="Resource" id="Resource_ydjjg"]
+script = ExtResource("5_aq5xe")
+image = ExtResource("5_xb5hj")
+message = "Welcome!"
+character_name = "Malcom"
+metadata/_custom_type_script = "uid://c5ik32mvnpeit"
+
+[sub_resource type="Resource" id="Resource_s8idl"]
+script = ExtResource("6_wn7uf")
+messages = Array[ExtResource("5_aq5xe")]([SubResource("Resource_ydjjg")])
+metadata/_custom_type_script = "uid://34gndysbd477"
+
+[sub_resource type="Resource" id="Resource_ji6gu"]
+script = ExtResource("5_aq5xe")
+image = ExtResource("6_trnbh")
+message = "*barks*"
+character_name = "Churro"
+metadata/_custom_type_script = "uid://c5ik32mvnpeit"
+
+[sub_resource type="Resource" id="Resource_mwpud"]
+script = ExtResource("5_aq5xe")
+image = ExtResource("6_trnbh")
+message = "*wags tail*"
+character_name = "Churro"
+metadata/_custom_type_script = "uid://c5ik32mvnpeit"
+
+[sub_resource type="Resource" id="Resource_tn1ju"]
+script = ExtResource("6_wn7uf")
+messages = Array[ExtResource("5_aq5xe")]([SubResource("Resource_ji6gu"), SubResource("Resource_mwpud")])
+metadata/_custom_type_script = "uid://34gndysbd477"
+
 [node name="big_house" type="Node2D" unique_id=335304936]
 
 [node name="TileMap" type="TileMap" parent="." unique_id=1680607938]
@@ -915,6 +948,9 @@ scale = Vector2(1, 16.680006)
 [node name="NPC" parent="." unique_id=2115791530 instance=ExtResource("4_71itv")]
 position = Vector2(696, 533)
 texture = ExtResource("5_xb5hj")
+components = Dictionary[String, Variant]({
+"dialogue": SubResource("Resource_s8idl")
+})
 
 [node name="NPC2" parent="." unique_id=1683755284 instance=ExtResource("4_71itv")]
 position = Vector2(971, 564)
@@ -922,6 +958,9 @@ position = Vector2(971, 564)
 [node name="NPC3" parent="." unique_id=1659050693 instance=ExtResource("4_71itv")]
 position = Vector2(852, 490)
 texture = ExtResource("6_trnbh")
+components = Dictionary[String, Variant]({
+"dialogue": SubResource("Resource_tn1ju")
+})
 
 [node name="TravelPoint" parent="." unique_id=434239583 instance=ExtResource("7_k6cfo")]
 position = Vector2(758, 682)
