@@ -146,12 +146,34 @@ components = Dictionary[String, Variant]({
 })
 activate_on_touch = true
 
+[node name="TravelPoint4" parent="." unique_id=1301140418 instance=ExtResource("7_o06y3")]
+position = Vector2(39, 44)
+scale = Vector2(0.6966803, 0.45331907)
+components = Dictionary[String, Variant]({
+"travel": ExtResource("19_1cojt"),
+"travel-custom_return": Vector2(38, 74),
+"travel-no_set_pos": true,
+"travel-return": true
+})
+activate_on_touch = true
+
 [node name="TravelPoint3" parent="." unique_id=1529181326 instance=ExtResource("7_o06y3")]
 position = Vector2(103.00001, 123)
 scale = Vector2(0.6966803, 0.45331907)
 components = Dictionary[String, Variant]({
 "travel": ExtResource("20_yq1aw"),
 "travel-custom_return": Vector2(103, 160),
+"travel-no_set_pos": true,
+"travel-return": true
+})
+activate_on_touch = true
+
+[node name="TravelPoint5" parent="." unique_id=713485873 instance=ExtResource("7_o06y3")]
+position = Vector2(486, 349)
+scale = Vector2(0.6966803, 0.45331907)
+components = Dictionary[String, Variant]({
+"travel": ExtResource("20_yq1aw"),
+"travel-custom_return": Vector2(486, 403),
 "travel-no_set_pos": true,
 "travel-return": true
 })
